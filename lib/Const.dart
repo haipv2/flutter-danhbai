@@ -1,0 +1,1 @@
+var DEFAULT_SETTINGS = "5,10,15,20";
